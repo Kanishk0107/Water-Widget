@@ -14,7 +14,7 @@ public class WaterWidget extends AppWidgetProvider {
         int[] ids = m.getAppWidgetIds(new ComponentName(c, WaterWidget.class));
         for (int id : ids) {
             RemoteViews v = new RemoteViews(c.getPackageName(), R.layout.widget);
-            v.setTextViewText(R.id.count, State.count(c) + " / 10 🥛");
+            v.setTextViewText(R.id.count, State.count(c) + " / " + State.GOAL + " 🥛");
             v.setOnClickPendingIntent(R.id.plus, action(c, "plus", 1));
             v.setOnClickPendingIntent(R.id.minus, action(c, "minus", 2));
             m.updateAppWidget(id, v);
