@@ -4,99 +4,64 @@
 
 # Water Widget
 
-**A little reminder to make room for water.**
+**Your drink. Your style. Your reminder.**
 
-A minimal Android home-screen widget for tracking your daily glasses.
+A minimal, customizable Android home-screen widget.
 
-[![Download APK](https://img.shields.io/badge/Download-Android%20APK-ffffff?style=for-the-badge&logo=android&logoColor=black)](https://github.com/Kanishk0107/Water-Widget/releases/download/v0.1.0/water-widget-v0.1.0.apk)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Download Android APK](https://img.shields.io/badge/Download-v2.0%20Preview-white?style=for-the-badge&logo=android&logoColor=black)](https://github.com/Kanishk0107/Water-Widget/releases/download/v2.0.0/water-widget-v2.0.0.apk)
 [![Android 8+](https://img.shields.io/badge/Android-8%2B-3DDC84?logo=android&logoColor=white)](https://developer.android.com/about/versions/oreo)
+[![MIT License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 
 </div>
 
-## A simpler way to remember
+Water Widget started as a small reminder for a Nothing Phone (1). Version 2 adds personal settings while keeping the counter on your home screen. Use it for water, tea, coffee, or another drink.
 
-It is easy to forget to drink water during a busy day. Water Widget keeps a small counter on your home screen, without a dashboard, account, advertising, or an internet connection. This project began as a personal widget for a Nothing Phone (1), with a minimal 2 × 2 design and a goal of 10 glasses.
+> **Preview:** GitHub Actions builds the APK and runs automated counter tests. UI, reminders, photos, history, and actual device behavior still require testing. Please share bugs and screenshots through Issues.
 
-> **Early release:** The project has built successfully, but it has not yet been verified on a physical Android device or emulator. Please report any issues you encounter.
+## Make it yours
 
-### What it does
+- **Your drink:** Set a name, emoji, daily goal and cup size.
+- **Your look:** Choose dark, light, blue, wallpaper-derived, custom hex color, or a photo. Adjust color-theme opacity and counter text size; photos use a dark overlay.
+- **Your rhythm:** Toggle reminders and choose start hour, end hour and frequency. Android can delay them.
+- **Multiple widgets:** Track drinks separately, each with its own settings and counter.
+- **Recent progress:** Tap the gear → View history to see previously recorded days.
+- **Local by design:** Settings, photos, counts and history stay on your device. No account, analytics or internet permission.
 
-- **Track with a tap:** Use + and − to record your glasses, up to the default goal of 10.
-- **Start fresh each day:** Your counter resets based on your phone’s local date; the displayed number refreshes when the widget updates.
-- **Get gentle reminders:** Approximately hourly between 9 AM and 9 PM until the goal is reached, if notifications are allowed. Android can delay them.
-- **Keep data on your device:** The counter is saved locally. The app does not request internet permission.
-- **Make it yours:** Fork the code and change the colors, layout, goal, or reminder schedule.
-
-The widget is provided by a small Android app package with no app-drawer icon. Android shows a one-time setup screen when you add it. Multiple copies share the same count.
+The widget counts servings rather than measuring drinks. History displays up to 30 recorded past dates.
 
 ## Download and install
 
-1. Download the [**Android APK for v0.1.0**](https://github.com/Kanishk0107/Water-Widget/releases/download/v0.1.0/water-widget-v0.1.0.apk), or open [Releases](https://github.com/Kanishk0107/Water-Widget/releases).
-2. On your Android phone, open the downloaded APK. If prompted, permit installation from your browser or file manager, then install.
-3. Long-press an empty part of your home screen → **Widgets** → **Water Widget**, and drag it onto the screen.
-4. Tap **Add widget** and allow notifications if you want reminders.
+[**Download v2.0 preview APK**](https://github.com/Kanishk0107/Water-Widget/releases/download/v2.0.0/water-widget-v2.0.0.apk) · [All releases](https://github.com/Kanishk0107/Water-Widget/releases)
 
-Requires Android 8.0 or later and a launcher that supports app widgets. Sizing depends on your launcher’s grid. Remove the widget by long-pressing it; uninstall through **Settings → Apps → Water Widget**.
+1. Download and open the APK on an Android 8+ phone.
+2. If prompted, allow your browser or file manager to install this APK.
+3. Long-press the home screen → **Widgets** → **Water Widget**. Place it and complete setup.
+4. Tap **⚙** on a widget to change its settings.
 
-The initial APK is a **debug build**. Future debug builds made with a different signing key cannot update it in place: uninstalling first may be necessary and will erase saved counts. Release signatures and physical-device compatibility are not yet verified. The download is not a Play Store release.
+**Upgrading from v1:** Preview APKs are debug-signed and may use different keys. If Android refuses the update, uninstall v1 and install v2; this deletes old data. V2 also stores data separately per widget and does not migrate v1 counts. Future builds signed with another key may have the same limitation.
 
-## Why hydration matters
+On Android 13+, allow notifications for reminders. To uninstall, use **Settings → Apps → Water Widget**.
 
-Drinking enough fluids supports everyday body functions:
+## How it works
 
-- Helps regulate body temperature.
-- Helps lubricate and cushion joints.
-- Protects the spinal cord and other sensitive tissues.
-- Helps the body remove waste through urine, perspiration, and bowel movements.
-- Helps prevent dehydration.
+The + and − controls change a locally stored counter. Each widget starts a new count for the local date when it next refreshes. A scheduler checks approximately hourly for reminders during your chosen hours and stops reminding when the goal is reached. Battery restrictions can delay updates. Android 12+ supports system wallpaper-derived colors; older versions use a dark fallback. The system image picker stores a downscaled photo copy privately.
 
-Source: [CDC: About Water and Healthier Drinks](https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/index.html).
+## Hydration and health
 
-**Ten glasses is only this widget’s default counter goal**, not a universal medical recommendation. Glass sizes vary, fluids can come from other drinks and food, and needs differ with activity, climate and health. Follow your clinician’s advice, especially if you have been told to restrict fluids. The [NHS hydration guide](https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/) explains that needs vary. This project does not claim that drinking ten glasses improves skin texture.
+Water helps regulate body temperature, cushion joints, protect sensitive tissues, remove waste and prevent dehydration. [CDC: Water and healthier drinks](https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/index.html).
 
-## Build it yourself
+**Ten servings is a customizable counter, not a medical recommendation.** Glass sizes and fluid needs vary. Follow your clinician’s advice if you have a fluid restriction. See the [NHS hydration guide](https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/).
 
-Android Studio is **not required**. You can use GitHub Actions or a local command-line setup.
+## Build and contribute
 
-### GitHub Actions
-
-1. Fork this repository.
-2. In your fork, open **Actions**, enable workflows if prompted, and select **Build Android APK → Run workflow**.
-3. When the run succeeds, download **water-widget-apk** from the run’s Artifacts and extract the ZIP. Artifacts can expire and may require a GitHub login.
-
-### Command line
-
-Install **JDK 17**, **Gradle 8.9**, and Android SDK Platform 35 and build tools, and set `ANDROID_HOME` to your SDK location. Then:
+Android Studio is optional. Fork the repository, open **Actions → Build Android APK → Run workflow**, and download the build artifact. Alternatively install JDK 17, Gradle 8.9 and Android SDK Platform 35, set `ANDROID_HOME`, then run:
 
 ```bash
 git clone https://github.com/Kanishk0107/Water-Widget.git
 cd Water-Widget
-gradle :app:assembleDebug
+gradle :app:testDebugUnitTest :app:assembleDebug
 ```
 
-The APK will be at `app/build/outputs/apk/debug/app-debug.apk`. The project currently does not include a Gradle wrapper.
+Find the APK in `app/build/outputs/apk/debug/`. The project does not yet include a Gradle wrapper. Start customizing with [widget.xml](app/src/main/res/layout/widget.xml), [SetupActivity.java](app/src/main/java/com/kanishk/waterwidget/SetupActivity.java), [WaterWidget.java](app/src/main/java/com/kanishk/waterwidget/WaterWidget.java), [State.java](app/src/main/java/com/kanishk/waterwidget/State.java), and [Reminder.java](app/src/main/java/com/kanishk/waterwidget/Reminder.java).
 
-### Customize
-
-| Change | File |
-| --- | --- |
-| Background, border and corners | [background.xml](app/src/main/res/drawable/background.xml) |
-| Widget layout, typography and buttons | [widget.xml](app/src/main/res/layout/widget.xml) |
-| Daily counter limit | [State.java](app/src/main/java/com/kanishk/waterwidget/State.java) |
-| Reminder hours and notification text | [Reminder.java](app/src/main/java/com/kanishk/waterwidget/Reminder.java) |
-| Setup description | [SetupActivity.java](app/src/main/java/com/kanishk/waterwidget/SetupActivity.java) |
-
-After changing the goal, also update the setup description, the reminder text, and the initial count text in the layout. Rebuild and install your own APK. A fork with a different application ID and signing key can be installed independently; modifying the ID requires updating the namespace and relevant component names.
-
-## Contribute
-
-Ideas, bug reports, accessibility improvements and pull requests are welcome. Please see [CONTRIBUTING.md](CONTRIBUTING.md). Fork the project, make it your own, or share a useful improvement back with the community.
-
-## Privacy
-
-The counter is stored in Android app preferences on your device. No account, analytics, or network permission is included. Removing the app deletes its local data. Notifications require permission on Android 13 and later.
-
-## License
-
-[MIT](LICENSE) © 2026 Kanishk Bhardwaj. You may use, modify, and redistribute this project under the license terms.
+Use and modify the code under the [MIT License](LICENSE). Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
