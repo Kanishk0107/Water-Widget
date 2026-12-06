@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Water Widget</string>
+    <string name="widget_description">Daily water tracker</string>
+</resources>
