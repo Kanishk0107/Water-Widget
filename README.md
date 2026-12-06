@@ -87,7 +87,7 @@ The APK will be at `app/build/outputs/apk/debug/app-debug.apk`. The project curr
 | Reminder hours and notification text | [Reminder.java](app/src/main/java/com/kanishk/waterwidget/Reminder.java) |
 | Setup description | [SetupActivity.java](app/src/main/java/com/kanishk/waterwidget/SetupActivity.java) |
 
-After changing the goal, also update the setup description and the initial count text in the layout. Rebuild and install your own APK. A fork with a different application ID and signing key can be installed independently; modifying the ID requires updating the namespace and relevant component names.
+After changing the goal, also update the setup description, the reminder text, and the initial count text in the layout. Rebuild and install your own APK. A fork with a different application ID and signing key can be installed independently; modifying the ID requires updating the namespace and relevant component names.
 
 ## Contribute
 
